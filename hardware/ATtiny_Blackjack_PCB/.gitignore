@@ -1,0 +1,9 @@
+# KiCad local settings, locks, and backups
+*.kicad_prl
+~*.lck
+/ATtiny_Blackjack-backups/
+
+# Generated board exports
+/ATtiny_Blackjack.glb
+/ATtiny_Blackjack.step
+/gerbers/
